@@ -56,7 +56,7 @@ while True:
         cont =  False
 
     if cont == False:
-        print("Informações invalidas, redigite!)
+        print("Informações invalidas, redigite!")
         nome = input("Digite o seu nome: ")
         idade = int(input("Digite sua idade: "))
         salario = float(input("Digite o seu salário: "))
@@ -79,3 +79,30 @@ while pop_A < pop_B:
     anos +=1
 
 print(f"A população do país A superou a população do país B depois de {anos} anos.")
+
+
+"""Exercício 5
+Altere o programa anterior permitindo ao usuário informar as populações e as taxas de crescimento iniciais. Valide a entrada e permita repetir a operação."""
+
+pop_a = int(input("Digite a população A: "))
+pop_b = int(input("Digite a população B: "))
+taxa_a = float(input("Digite a taxa de crescimento de A: "))
+taxa_b = float(input("Digite a taxa de crescimento de B: "))
+
+
+anos = 0 
+if pop_a < pop_b:
+    while pop_a < pop_b:
+        pop_a += (pop_a)*(taxa_a)
+        pop_b += (pop_b)*(taxa_b)
+        anos +=1
+
+    print(f"A população do país A superou a população do país B depois de {anos} anos.")
+
+else:
+    while pop_b < pop_a:
+        pop_a += (pop_a)*(taxa_a)
+        pop_b += (pop_b)*(taxa_b)
+        anos +=1
+
+    print(f"A população do país B superou a população do país A depois de {anos} anos.")
