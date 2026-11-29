@@ -82,3 +82,27 @@ while t >= 0:
   print(nome[:t])
   t -= 1
 
+"""Data por extenso. Faça um programa que solicite a data de nascimento (dd/mm/aaaa) do usuário e imprima a data com o nome do mês por extenso.
+
+Data de Nascimento: 29/10/1973
+Você nasceu em  29 de Outubro de 1973."""
+
+"""Exercício 07
+Conta espaços e vogais. Dado uma string com uma frase informada pelo usuário (incluindo espaços em branco), conte:
+
+quantos espaços em branco existem na frase.
+quantas vezes aparecem as vogais a, e, i, o, u."""
+
+frase = input("Digite a frase: ")
+esp = 0
+vogais = 0
+for letra in frase:
+  if letra == " ":
+    esp += 1
+  elif letra in "AEIOUaeiou":
+    vogais += 1
+  else:
+    continue
+
+print(f"O números de espaços em branco na frase é {esp} e de vogais é {vogais}")
+    
