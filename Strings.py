@@ -76,9 +76,9 @@ FU
 F"""
 
 nome = input("Digite o nome: ")
-aux = ""
-for letra in nome:
-  aux += letra
-  print(aux)
+t = len(nome)
 
-#Consertar codigo
+while t >= 0:
+  print(nome[:t])
+  t -= 1
+
