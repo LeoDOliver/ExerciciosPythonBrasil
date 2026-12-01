@@ -110,4 +110,16 @@ print(f"O números de espaços em branco na frase é {esp} e de vogais é {vogai
 Palíndromo. Um palíndromo é uma seqüência de caracteres cuja leitura é idêntica se feita da direita para esquerda ou vice−versa. Por exemplo: OSSO e OVO são palíndromos. 
 Em textos mais complexos os espaços e pontuação são ignorados. A frase SUBI NO ONIBUS é o exemplo de uma frase palíndroma onde os espaços foram ignorados. 
 Faça um programa que leia uma seqüência de caracteres, mostre−a e diga se é um palíndromo ou não."""
-    
+
+frase = input("Digite a frase: ")
+frase_inversa = frase[::-1]
+
+frase = frase.lower()
+frase = frase.replace(" ","")
+frase_inversa = frase_inversa.lower()
+frase_inversa = frase_inversa.replace(" ","")
+
+if frase == frase_inversa:
+    print("A frase é um palindromo")
+else:
+    print("A frase não é um palindromo")
