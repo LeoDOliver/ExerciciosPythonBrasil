@@ -123,3 +123,14 @@ if frase == frase_inversa:
     print("A frase é um palindromo")
 else:
     print("A frase não é um palindromo")
+
+
+"""Exercício 9
+Verificação de CPF. 
+Desenvolva um programa que solicite a digitação de um número de CPF no formato xxx.xxx.xxx-xx e 
+indique se é um número válido ou inválido através da validação dos dígitos verificadores edos caracteres de formatação.
+"""
+
+"""Exercício 10
+Exercício 10
+Número por extenso. Escreva um programa que solicite ao usuário a digitação de um número até 99 e imprima-o na tela por extenso."""
