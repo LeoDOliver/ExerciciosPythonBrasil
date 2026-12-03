@@ -134,3 +134,22 @@ indique se é um número válido ou inválido através da validação dos dígit
 """Exercício 10
 Exercício 10
 Número por extenso. Escreva um programa que solicite ao usuário a digitação de um número até 99 e imprima-o na tela por extenso."""
+
+
+"""Exercício 11
+Jogo de Forca. Desenvolva um jogo da forca. O programa terá uma lista de palavras lidas de um arquivo texto e escolherá uma aleatoriamente. 
+O jogador poderá errar 6 vezes antes de ser enforcado.
+
+Digite uma letra: A
+-> Você errou pela 1ª vez. Tente de novo!
+
+Digite uma letra: O
+A palavra é: _ _ _ _ O
+
+Digite uma letra: E
+A palavra é: _ E _ _ O
+
+Digite uma letra: S
+-> Você errou pela 2ª vez. Tente de novo!
+"""
+
