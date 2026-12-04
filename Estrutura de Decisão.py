@@ -292,3 +292,17 @@ elif media >= 0 and media < 4.0:
     print(f"Suas notas foram {nota1} e {nota2}, a média é {media}, seu conceito é E e você está REPROVADO (A)")
 else:
     print("Valor invalido")
+
+"""Exercício 15 - Exercício 15
+Faça um programa que peça os 3 lados de um triângulo. O programa deverá informar se os valores podem ser um triângulo. Indique, caso os lados formem um triângulo, se o mesmo é: equilátero, isósceles ou escaleno.
+
+Dicas:
+
+Três lados formam um triângulo quando a soma de quaisquer dois lados for maior que o terceiro;
+Triângulo Equilátero: três lados iguais;
+Triângulo Isósceles: quaisquer dois lados iguais;
+Triângulo Escaleno: três lados diferentes;"""
+
+lado_1 = int(input("Digite o valor do primeiro lado: "))
+lado_2 = int(input("Digite o valor do segundo lado: "))
+lado_3 = int(input("Digite o valor do terceiro lado: "))
