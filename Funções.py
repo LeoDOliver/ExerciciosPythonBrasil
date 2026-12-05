@@ -51,5 +51,18 @@ n1 = int(input("Digite o primeiro número: "))
 n2 = int(input("Digite o segundo número: "))
 n3 = int(input("Digite o terceiro número: "))
 
+
 resultado = soma(n1,n2,n3)
 print(resultado)
+
+"""Exercício 04
+Faça um programa, com uma função que necessite de um argumento. A função retorna o valor de caractere P, se seu argumento for positivo, e N, se seu argumento for zero ou negativo."""
+
+def arg_p_n(num):
+  if num > 0:
+    print("P")
+  elif num < 0:
+    print("N")
+
+num = float(input("Digite um número: "))
+arg_p_n(num)
