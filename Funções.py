@@ -88,3 +88,6 @@ o programa deverá voltar a pedir outro valor de prestação e assim continuar a
 Neste momento, o programa deverá ser encerrado, exibindo o relatório do dia, que conterá a quantidade e o valor total de prestações pagas no dia. 
 O cálculo do valor a ser pago é feito da seguinte forma. Para pagamentos sem atraso, cobrar o valor da prestação. 
 Quando houver atraso, cobrar 3% de multa, mais 0,1% de juros por dia de atraso."""
+
+"""Exercício 08
+Faça uma função que informe a quantidade de dígitos de um determinado número inteiro informado."""
