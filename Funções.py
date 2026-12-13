@@ -101,5 +101,9 @@ Se, na primeira jogada, você tirar 7 ou 11, você um "natural" e ganhou. Se voc
 Se, na primeira jogada, você fez um 4, 5, 6, 8, 9 ou 10,este é seu "Ponto". Seu objetivo agora é continuar jogando os dados até tirar este número novamente. 
 Você perde, no entanto, se tirar um 7 antes de tirar este Ponto novamente."""
 
+"""Exercício 11
+Data com mês por extenso. Construa uma função que receba uma data no formato DD/MM/AAAA e devolva uma string no formato D de mes_por_extenso de AAAA. 
+Opcionalmente, valide a data e retorne None caso a data seja inválida."""
+
 
 
