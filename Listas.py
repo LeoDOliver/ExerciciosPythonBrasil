@@ -11,3 +11,13 @@ print(num_int)
 
 """Exercício 02
 Faça um programa que leia um vetor de 10 números reais e mostre-os na ordem inversa."""
+num = []
+cont = 0 
+while cont < 10:
+    aux = int(input('Digite um número: '))
+    num.append(aux)
+    print("Número adicionado!")
+    cont += 1
+    
+for i in range(9,-1, -1):
+    print(num[i])
