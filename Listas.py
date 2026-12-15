@@ -21,3 +21,6 @@ while cont < 10:
     
 for i in range(9,-1, -1):
     print(num[i])
+
+"""Exercício 03
+Faça um programa que leia 4 notas, mostre as notas e a média na tela."""
