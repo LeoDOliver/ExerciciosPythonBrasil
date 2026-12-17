@@ -72,6 +72,9 @@ Faça um programa com uma função chamada soma_imposto. A função possui dois 
 que é a quantia de imposto sobre vendas expressas em porcentagem, e custo, que é o custo de um item antes do imposto. 
 A função "altera" o valor de custo para incluir o imposto sobre vendas.
 """
+def soma_imposto(taxa_imposto, custo):
+    custo = custo + (custo*taxa)/100
+
 """Exercício 06
 Faça um programa que converta a notação de 24 horas para a notação de 12 horas. Por exemplo, o programa deve converter 14:25 em 2:25 P.M.
 A entrada é dada em dois inteiros. 
