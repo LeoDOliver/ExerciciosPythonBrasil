@@ -95,6 +95,14 @@ Quando houver atraso, cobrar 3% de multa, mais 0,1% de juros por dia de atraso."
 """Exercício 08
 Faça uma função que informe a quantidade de dígitos de um determinado número inteiro informado."""
 
+def num_digitos(n):
+  digitos = len(str(n))
+  return digitos
+
+n = int(input("Informe o número inteiro: "))
+resultado = num_digitos(n)
+print(f"O número de digitos é igual a {resultado}")
+
 """Exercício 09
 Reverso do número. Faça uma função que retorne o reverso de um número inteiro informado. Por exemplo: 127 -> 721."""
 
