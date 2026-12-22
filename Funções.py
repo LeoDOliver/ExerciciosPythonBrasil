@@ -74,6 +74,12 @@ A função "altera" o valor de custo para incluir o imposto sobre vendas.
 """
 def soma_imposto(taxa_imposto, custo):
     custo = custo + (custo*taxa)/100
+    return custo
+
+custo = int(input("Digite o custo do produto: "))
+taxa_imposto = int(input("Digite a porcentagem da taxa do imposto: "))
+custo_total = soma_imposto(taxa_imposto, custo)
+print(f"O custo total do produto é {custo_total}")
 
 """Exercício 06
 Faça um programa que converta a notação de 24 horas para a notação de 12 horas. Por exemplo, o programa deve converter 14:25 em 2:25 P.M.
