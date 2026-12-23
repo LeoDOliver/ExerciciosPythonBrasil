@@ -89,6 +89,19 @@ Deve haver pelo menos duas funções: uma para fazer a conversão e uma para a s
 Assim, a função para efetuar as conversões terá um parâmetro formal para registrar se é A.M. ou P.M. 
 Inclua um loop que permita que o usuário repita esse cálculo para novos valores de entrada todas às vezes que desejar."""
 
+def converter_horas(hora):
+    hora = hora - 12
+    return hora
+
+hora = int(input("Digite a hora: "))
+minutos = int(input("Digite os minutos: "))
+
+if hora < 12:
+  print(f"{hora}:{minutos} AM")
+else:
+  hora_correta = converter_horas(hora)
+  print(f"{hora_correta}:{minutos} PM")
+
 """Exercício 07
 Faça um programa que use a função valor_pagamento para determinar o valor a ser pago por uma prestação de uma conta. 
 O programa deverá solicitar ao usuário o valor da prestação e o número de dias em atraso e passar estes valores para a função valor_pagamento, 
