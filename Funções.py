@@ -125,6 +125,15 @@ print(f"O número de digitos é igual a {resultado}")
 """Exercício 09
 Reverso do número. Faça uma função que retorne o reverso de um número inteiro informado. Por exemplo: 127 -> 721."""
 
+def reverter_num(num):
+    aux = str(num)
+    aux = aux[::-1]
+    return aux
+
+num = int(input("Digite um número: "))
+reverso = reverter_num(num)
+print(f"O número invertido é {reverso}")
+
 """Exercício 10
 Jogo de Craps. Faça um programa que implemente um jogo de Craps. O jogador lança um par de dados, obtendo um valor entre 2 e 12. 
 Se, na primeira jogada, você tirar 7 ou 11, você um "natural" e ganhou. Se você tirar 2, 3 ou 12 na primeira jogada, isto é chamado de "craps" e você perdeu. 
